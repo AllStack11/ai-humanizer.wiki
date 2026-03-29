@@ -32,7 +32,7 @@ We believe in the power of collaboration and open-source software. 💡 Whether 
 
 ## 🚀 How to Contribute
 
-1.  **🍴 Fork and ⭐ Star**: If you find this project useful, feel free to fork it and give it a star on GitHub! 🌟
+1.  **🍴 Fork and Star**: If you find this project useful, feel free to fork it and give it a star on GitHub! 🌟
 2.  **🚩 Report Issues**: Found a bug? Have a feature request? Open an issue on the main repository. 🐛
 3.  **🏗️ Submit Pull Requests**: Want to add a feature or fix a bug? We love PRs! 💖
 4.  **📢 Share Your Profiles**: If you've created a great writing profile, share the settings with the community! 📝
