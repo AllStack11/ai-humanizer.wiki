@@ -1,4 +1,4 @@
-# 👋 Welcome to the Voice Humanizer Wiki 🎙️✨
+# Welcome to the Voice Humanizer Wiki 🎙️✨
 
 Welcome to the official wiki for **Voice Humanizer**! 🚀 This project is a simple yet powerful interface designed to rewrite text to sound like your personal voice or to expand short drafts into detailed content while maintaining your unique tone. ✍️🌈
 
