@@ -28,7 +28,7 @@ We believe in the power of collaboration and open-source software. 💡 Whether 
 
 ### ✍️ A Personal Note from the Author
 
-> "I'm building this to learn and create something useful. 📚 I encourage everyone to use this, share it, and help me make it better. 🤝 All I ask is that if you make changes or find something I've done wrong, please let me know! 📣 I'm here to learn, so feel free to teach me what you've changed and why. 🎓 Your feedback is incredibly valuable to me!" ❤️
+> "I'm building this to learn and create something useful. I encourage everyone to use this, share it, and help me make it better. All I ask is that if you make changes or find something I've done wrong, please let me know! I'm here to learn, so feel free to teach me what you've changed and why. Your feedback is incredibly valuable to me!" ❤️
 
 ## 🚀 How to Contribute
 
