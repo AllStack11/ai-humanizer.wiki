@@ -7,7 +7,7 @@ Welcome to the official wiki for **Voice Humanizer**! 🚀 This project is a sim
 Voice Humanizer is built using a modern tech stack to provide a seamless experience across different platforms: 💻🌐
 
 - **⚛️ Frontend**: [React](https://reactjs.org/) with [Vite](https://vitejs.dev/) for a fast, responsive web interface. ⚡
-- **🦀 Desktop Integration**: [Tauri](https://tauri.app/) to package the web application as a native desktop app for Windows, macOS, and Linux. 📦
+- **🦀 Desktop Integration**: [Tauri](https://tauri.app/) to package the web application as a native desktop app for Windows, macOS, and Linux.
 - **🤖 AI Integration**: Leverages [OpenRouter](https://openrouter.ai/) for access to various LLMs, allowing for high-quality text humanization and elaboration. 🧠
 - **☁️ Deployment**: Optimized for cloud deployment (e.g., [Vercel](https://vercel.com/)) while also being easy to run locally. 🏠
 
